@@ -1,11 +1,16 @@
 # aprenda-c
 
-Material de estudo de Linguagem de Programação em C para estudantes de Engenharia Elétrica da UFMA.
+# aprenda-c
 
-Exercícios resolvidos e explicados, com plano da solução, teste de mesa, casos de borda e erros comuns.
+<img align="right" width="200" alt="eb32231450fd633d0707e1984d3698bb" src="https://github.com/user-attachments/assets/e789aceb-a31b-4d7b-9fd2-3f0db93ffb9d" />
+
+Material de estudo de C para estudantes de Engenharia Elétrica da UFMA.
+
+Lógicas clássicas explicadas passo a passo, com exercícios em nível de prova. Aqui o foco é treinar o raciocínio.
+
+<br clear="right">
 
 ## Antes de começar
-
 Programar em C não é fácil, e este material não vai fazer isso por você.
 Ele existe para te mostrar o caminho, mas quem percorre é você.
 
@@ -24,13 +29,13 @@ some. O que fica é o que você praticou com as próprias mãos.
 ### Como usar IA 
 
 A IA pode ser uma boa forma de você aprender de uma forma mais 
-eficiente, mas se usado de forma errada pode atrapalhar.A diferença 
+eficiente, mas se usado de forma errada pode atrapalhar. A diferença 
 está em como você pede.
 
 **Use para:**
 - pedir uma dica, sem a resposta completa;
 - entender por que seu código deu erro;
-- pedir para compilar o SEU código;
+- pedir dicas para ver onde está o erro do seu código(mas tome cuiado aqui);
 - pedir exercícios parecidos para treinar;
 - explicar de outro jeito um conceito que você não entendeu.
 
@@ -63,11 +68,11 @@ material vai te poupar caminho. Bons estudos!
 |-------|---------|-------|
 | 01 - Básico | operadores, if/else, laços | Iniciante I |
 | 02 - Vetores e Strings | vetores, fgets, LimparN, palavra por palavra, tabela ASCII | Iniciante II |
-| 03 - Aatrizes | lógica de matriz, ler uma matriz e questões | Intermediário I |
+| 03 - Matrizes | lógica de matriz, ler uma matriz e questões | Intermediário I |
 | 04 - Funções | funções, retorno, funções úteis | Intermediário II |
 | 05 - Ponteiros | ponteiro como parâmetro, aritmética de ponteiros | Intermediário III |
 | 06 - Desafios | exercícios nível prova ou um pouco superior (matriz e string) | Avançado I |
 
 ## Encontrou um erro?
 
-Abra uma Issue aqui no repositório ou envie um e-mail para: seu@email.com
+Abra uma Issue aqui no repositório ou envie um e-mail para: arthur.al@discente.ufma 
